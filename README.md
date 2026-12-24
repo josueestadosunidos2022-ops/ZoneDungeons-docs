@@ -1,5 +1,29 @@
 # ZoneDungeons
 
+## Current version / Versión actual: 1.0.0-beta24
+
+### English
+
+Compatible with ZoneLevelUp 2.0.0. Forge 47.4.10+ is required. Update client and server together.
+
+- Dungeon chests keep their loot profile and add personal ecosystem loot: 1 item, or 2 in dungeons of level 80+.
+- MasmorrasZ chests hold useful materials and rewards based on dungeon level.
+- Loot caps protect the server economy.
+
+### Español
+
+Compatible con ZoneLevelUp 2.0.0. Requiere Forge 47.4.10 o posterior. Actualiza cliente y servidor a la vez.
+
+- Los cofres conservan su perfil de botín y añaden botín personal: 1 objeto, o 2 en mazmorras de nivel 80 o más.
+- Los cofres de MasmorrasZ dan materiales útiles y premios según el nivel de la mazmorra.
+- Los topes de botín protegen la economía del servidor.
+
+[Files on CurseForge / Archivos en CurseForge](https://www.curseforge.com/projects/1762213/files)
+
+## Previous documentation / Documentación anterior
+
+The versions named below are historical. / Las versiones citadas abajo son históricas.
+
 ## 1.0.0-beta15 · Entradas y edición / Entrances and editing
 
 ### Español
